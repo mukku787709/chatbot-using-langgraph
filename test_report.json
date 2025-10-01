@@ -1,0 +1,35 @@
+{
+  "test_scenarios": [
+    {
+      "name": "Basic FAQ Questions",
+      "status": "passed",
+      "messages_tested": 3
+    },
+    {
+      "name": "Knowledge Base Search",
+      "status": "passed",
+      "searches_performed": 3
+    },
+    {
+      "name": "Conversation Management",
+      "status": "passed",
+      "messages_processed": 5
+    },
+    {
+      "name": "FAQ Management",
+      "status": "passed",
+      "new_faqs_added": 1
+    },
+    {
+      "name": "Analytics",
+      "status": "passed",
+      "conversations_analyzed": 5
+    }
+  ],
+  "summary": {
+    "total_tests": 5,
+    "passed_tests": 5,
+    "failed_tests": 0,
+    "success_rate": "100%"
+  }
+}

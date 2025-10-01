@@ -1,0 +1,24 @@
+# Core LangChain and LangGraph dependencies
+langchain>=0.1.0
+langchain-openai>=0.1.0
+langchain-community>=0.0.30
+langgraph>=0.1.0
+langsmith>=0.1.0
+
+# Vector database and embeddings
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# Web interface
+streamlit>=1.30.0
+streamlit-chat>=0.1.0
+
+# Data processing and utilities
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Additional utilities
+requests>=2.30.0
+typing-extensions>=4.8.0
